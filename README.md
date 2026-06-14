@@ -1,7 +1,7 @@
 # CardRush
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/larylyy/-/main/screenshot.png" width="300" alt="CardRush Gameplay Screenshot">
+  <img src="./screenshot.png" width="300" alt="CardRush Gameplay Screenshot">
 </p>
 
 <p align="center">
