@@ -1,4 +1,4 @@
-# CardRush
+# 皇室战争 下面就是图片没有可能没有加载出来
 
 <p align="center">
   <img src="./screenshot.png" width="300" alt="CardRush Gameplay Screenshot">
