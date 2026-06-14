@@ -1,0 +1,399 @@
+{
+  "gameConfig": {
+    "elixirRegenRate": 2.8,
+    "maxElixir": 10,
+    "battleTime": 180,
+    "towerHealth": 2400,
+    "kingTowerHealth": 4000
+  },
+  "cards": [
+    {
+      "id": "barbarians",
+      "name": "野蛮人",
+      "cost": 5,
+      "type": "unit",
+      "icon": "蛮",
+      "health": 620,
+      "damage": 125,
+      "speed": 1.25,
+      "range": 1,
+      "attackSpeed": 1.3,
+      "targetType": "ground",
+      "color": "#D9A441",
+      "attackConfig": {
+        "type": "melee_slash"
+      }
+    },
+    {
+      "id": "archer",
+      "name": "弓箭手",
+      "cost": 3,
+      "type": "unit",
+      "icon": "弓",
+      "health": 300,
+      "damage": 90,
+      "speed": 1.05,
+      "range": 5.2,
+      "attackSpeed": 1.3,
+      "targetType": "both",
+      "color": "#2E7D32",
+      "attackConfig": {
+        "type": "ranged_arrow",
+        "projectileSpeed": 10,
+        "projectileType": "arrow"
+      }
+    },
+    {
+      "id": "witch",
+      "name": "巫婆",
+      "cost": 5,
+      "type": "unit",
+      "icon": "巫",
+      "health": 560,
+      "damage": 115,
+      "speed": 1,
+      "range": 5.5,
+      "attackSpeed": 1.3,
+      "targetType": "both",
+      "color": "#6C3483",
+      "attackConfig": {
+        "type": "ranged_magic",
+        "projectileSpeed": 8,
+        "projectileType": "bolt",
+        "hitEffect": "stun",
+        "effectDuration": 0.45
+      },
+      "aoeRadius": 1
+    },
+    {
+      "id": "wizard",
+      "name": "法师",
+      "cost": 5,
+      "type": "unit",
+      "icon": "法",
+      "health": 450,
+      "damage": 200,
+      "speed": 1,
+      "range": 5.5,
+      "attackSpeed": 1.3,
+      "targetType": "both",
+      "color": "#3498DB",
+      "attackConfig": {
+        "type": "ranged_magic",
+        "projectileSpeed": 9,
+        "projectileType": "fireball",
+        "hitEffect": "burn",
+        "effectDuration": 2,
+        "effectValue": 20
+      },
+      "aoeRadius": 1.5
+    },
+    {
+      "id": "elf_archer",
+      "name": "精灵射手",
+      "cost": 3,
+      "type": "unit",
+      "icon": "精",
+      "health": 260,
+      "damage": 105,
+      "speed": 1.35,
+      "range": 5.8,
+      "attackSpeed": 1.3,
+      "targetType": "both",
+      "color": "#27AE60",
+      "attackConfig": {
+        "type": "ranged_arrow",
+        "projectileSpeed": 12,
+        "projectileType": "arrow"
+      }
+    },
+    {
+      "id": "valkyrie",
+      "name": "女武神",
+      "cost": 4,
+      "type": "unit",
+      "icon": "武",
+      "health": 1200,
+      "damage": 180,
+      "speed": 1.2,
+      "range": 1.2,
+      "attackSpeed": 1.3,
+      "targetType": "ground",
+      "color": "#E67E22",
+      "attackConfig": {
+        "type": "melee_aoe",
+        "meleeShape": "circle"
+      },
+      "aoeRadius": 1
+    },
+    {
+      "id": "prince",
+      "name": "王子",
+      "cost": 5,
+      "type": "unit",
+      "icon": "王",
+      "health": 1000,
+      "damage": 300,
+      "speed": 2,
+      "range": 1.5,
+      "attackSpeed": 1.3,
+      "targetType": "ground",
+      "color": "#C0A060",
+      "attackConfig": {
+        "type": "melee_charge",
+        "chargeSpeedMul": 2.5,
+        "chargeDamageMul": 2,
+        "hitEffect": "stun",
+        "effectDuration": 1
+      },
+      "chargeBonus": 2
+    },
+    {
+      "id": "skeletons",
+      "name": "骷髅",
+      "cost": 1,
+      "type": "unit",
+      "icon": "骷",
+      "health": 80,
+      "damage": 50,
+      "speed": 1.8,
+      "range": 1,
+      "attackSpeed": 1.3,
+      "targetType": "ground",
+      "color": "#ECF0F1",
+      "attackConfig": {
+        "type": "melee_slash"
+      }
+    },
+    {
+      "id": "mini_pekka",
+      "name": "迷你皮卡",
+      "cost": 4,
+      "type": "unit",
+      "icon": "小",
+      "health": 700,
+      "damage": 350,
+      "speed": 2,
+      "range": 1,
+      "attackSpeed": 1.3,
+      "targetType": "ground",
+      "color": "#3498DB",
+      "attackConfig": {
+        "type": "melee_slash"
+      }
+    },
+    {
+      "id": "giant_skeleton",
+      "name": "巨型骷髅",
+      "cost": 6,
+      "type": "unit",
+      "icon": "骨",
+      "health": 1800,
+      "damage": 170,
+      "speed": 0.9,
+      "range": 1,
+      "attackSpeed": 1.3,
+      "targetType": "ground",
+      "color": "#BDC3C7",
+      "attackConfig": {
+        "type": "melee_aoe",
+        "meleeShape": "circle"
+      },
+      "aoeRadius": 2
+    },
+    {
+      "id": "baby_dragon",
+      "name": "飞行龙宝宝",
+      "cost": 4,
+      "type": "unit",
+      "icon": "龙",
+      "health": 600,
+      "damage": 100,
+      "speed": 1.5,
+      "range": 3.5,
+      "attackSpeed": 1.3,
+      "targetType": "both",
+      "color": "#2ECC71",
+      "attackConfig": {
+        "type": "ranged_magic",
+        "projectileSpeed": 7,
+        "projectileType": "fireball"
+      },
+      "aoeRadius": 1.5,
+      "isFlying": true
+    },
+    {
+      "id": "pekka",
+      "name": "大皮卡",
+      "cost": 7,
+      "type": "unit",
+      "icon": "大",
+      "health": 2600,
+      "damage": 520,
+      "speed": 0.85,
+      "range": 1,
+      "attackSpeed": 1.3,
+      "targetType": "ground",
+      "color": "#2C3E50",
+      "attackConfig": {
+        "type": "melee_slash"
+      }
+    },
+    {
+      "id": "musketeer",
+      "name": "女枪手",
+      "cost": 4,
+      "type": "unit",
+      "icon": "枪",
+      "health": 500,
+      "damage": 130,
+      "speed": 1,
+      "range": 6,
+      "attackSpeed": 1.3,
+      "targetType": "both",
+      "color": "#8E44AD",
+      "attackConfig": {
+        "type": "ranged_arrow",
+        "projectileSpeed": 14,
+        "projectileType": "arrow"
+      }
+    },
+    {
+      "id": "giant",
+      "name": "巨人",
+      "cost": 5,
+      "type": "unit",
+      "icon": "巨",
+      "health": 2200,
+      "damage": 150,
+      "speed": 0.8,
+      "range": 1,
+      "attackSpeed": 1.3,
+      "targetType": "building",
+      "color": "#D35400",
+      "attackConfig": {
+        "type": "building_focus"
+      }
+    },
+    {
+      "id": "ice_wizard",
+      "name": "冰法师",
+      "cost": 3,
+      "type": "unit",
+      "icon": "冰",
+      "health": 520,
+      "damage": 95,
+      "speed": 1,
+      "range": 5.5,
+      "attackSpeed": 1.3,
+      "targetType": "both",
+      "color": "#74B9FF",
+      "attackConfig": {
+        "type": "ranged_magic",
+        "projectileSpeed": 9,
+        "projectileType": "bolt",
+        "hitEffect": "freeze",
+        "effectDuration": 1.5,
+        "effectValue": 0.45
+      },
+      "aoeRadius": 1
+    },
+    {
+      "id": "hog_rider",
+      "name": "野猪骑士",
+      "cost": 4,
+      "type": "unit",
+      "icon": "猪",
+      "health": 900,
+      "damage": 160,
+      "speed": 2.5,
+      "range": 1,
+      "attackSpeed": 1.3,
+      "targetType": "building",
+      "color": "#8B6914",
+      "attackConfig": {
+        "type": "melee_charge",
+        "chargeSpeedMul": 1.8,
+        "chargeDamageMul": 1.5,
+        "hitEffect": "knockback"
+      },
+      "chargeBonus": 1.5
+    },
+    {
+      "id": "bomber",
+      "name": "骷髅炸弹",
+      "cost": 3,
+      "type": "unit",
+      "icon": "炸",
+      "health": 250,
+      "damage": 180,
+      "speed": 1.2,
+      "range": 4.5,
+      "attackSpeed": 9.9,
+      "targetType": "ground",
+      "color": "#636E72",
+      "attackConfig": {
+        "type": "ranged_bomb",
+        "projectileSpeed": 6,
+        "projectileType": "bomb"
+      }
+    },
+    {
+      "id": "royal_giant",
+      "name": "皇家巨人",
+      "cost": 6,
+      "type": "unit",
+      "icon": "皇",
+      "health": 2400,
+      "damage": 190,
+      "speed": 0.75,
+      "range": 1.2,
+      "attackSpeed": 1.3,
+      "targetType": "building",
+      "color": "#D6A251",
+      "attackConfig": {
+        "type": "melee_slash"
+      }
+    },
+    {
+      "id": "princess",
+      "name": "公主",
+      "cost": 3,
+      "type": "unit",
+      "icon": "主",
+      "health": 240,
+      "damage": 140,
+      "speed": 1,
+      "range": 7.5,
+      "attackSpeed": 1.3,
+      "targetType": "both",
+      "color": "#E84393",
+      "attackConfig": {
+        "type": "ranged_arrow",
+        "projectileSpeed": 13,
+        "projectileType": "arrow"
+      },
+      "aoeRadius": 1
+    },
+    {
+      "id": "minions",
+      "name": "小恶魔",
+      "cost": 3,
+      "type": "unit",
+      "icon": "恶",
+      "health": 200,
+      "damage": 80,
+      "speed": 2,
+      "range": 3,
+      "attackSpeed": 1.3,
+      "targetType": "both",
+      "color": "#6C5CE7",
+      "attackConfig": {
+        "type": "ranged_magic",
+        "projectileSpeed": 9,
+        "projectileType": "bolt"
+      },
+      "isFlying": true
+    }
+  ]
+}
